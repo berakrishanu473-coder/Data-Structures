@@ -9,10 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 ## String
 |  |
 | ------- |
+| [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [3884-first-matching-character-from-both-ends](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -64,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3884-first-matching-character-from-both-ends) |
+## Design
+|  |
+| ------- |
+| [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
+## Trie
+|  |
+| ------- |
+| [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
 <!---LeetCode Topics End-->
