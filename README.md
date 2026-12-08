@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
+| [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2256-minimum-average-difference) |
 ## Hash Table
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0676-implement-magic-dictionary](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
+| [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 ## String
 |  |
@@ -28,10 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0669-trim-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0676-implement-magic-dictionary](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0676-implement-magic-dictionary) |
+| [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
@@ -61,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0669-trim-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 ## Binary Search Tree
 |  |
 | ------- |
