@@ -7,10 +7,11 @@ class Solution {
             map.put(nums[i], i);
         }
 
-        for(int[] a: op) {
-            int idx = map.get(a[0]);
-            map.remove(a[0]);
-            map.put(a[1], idx);
+        for(int i=0;i<m;i++) {
+            int val = op[i][0];
+            int idx = map.get(val);
+            map.remove(val);
+            map.put(op[i][1], idx);
         }
 
         for(int val: map.keySet()) {
