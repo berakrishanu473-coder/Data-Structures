@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2295-replace-elements-in-an-array) |
@@ -39,15 +40,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0676-implement-magic-dictionary](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0676-implement-magic-dictionary) |
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
+| [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
+| [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 ## Sorting
 |  |
@@ -128,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
+## Matrix
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
