@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0728-self-dividing-numbers](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0728-self-dividing-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
