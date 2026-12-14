@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0724-find-pivot-index](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0724-find-pivot-index) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2301-match-substring-after-replacement) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Math
 |  |
 | ------- |
