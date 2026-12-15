@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0724-find-pivot-index](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0724-find-pivot-index) |
+| [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0669-trim-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0669-trim-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
 ## Binary Tree
 |  |
 | ------- |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0676-implement-magic-dictionary](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
+| [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
 ## Trie
 |  |
 | ------- |
@@ -176,4 +179,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0725-split-linked-list-in-parts](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0725-split-linked-list-in-parts) |
+## Segment Tree
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
+## Ordered Set
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
