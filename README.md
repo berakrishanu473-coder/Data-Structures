@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
+| [0682-baseball-game](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0682-baseball-game) |
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
@@ -130,10 +131,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0682-baseball-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0682-baseball-game) |
 | [2295-replace-elements-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
