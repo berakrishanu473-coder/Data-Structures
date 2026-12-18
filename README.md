@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0724-find-pivot-index) |
 | [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
 | [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Binary Tree
 |  |
 | ------- |
