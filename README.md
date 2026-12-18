@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0724-find-pivot-index](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0724-find-pivot-index) |
 | [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
+| [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -200,4 +202,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
