@@ -5,17 +5,15 @@ class Solution {
 
         for(int i=0;i<m;i++) {
             if(s.contains(words[i]) && s.charAt(idx) == words[i].charAt(0)) {
-                if(idx + words[i].length() <= n) {
-                    idx += words[i].length(); 
-                } else {
-                    return false;
-                }
+                idx += words[i].length(); 
             } else {
                 return false;
             }
 
             if(idx == n) {
                 return true;
+            } else if(idx > n) {
+                return false;
             }
         }
 
