@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
+| [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2301-match-substring-after-replacement) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0677-map-sum-pairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0677-map-sum-pairs) |
 | [0680-valid-palindrome-ii](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0680-valid-palindrome-ii) |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
+| [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
 | [0680-valid-palindrome-ii](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Longest Increasing Subsequence
@@ -124,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
