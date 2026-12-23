@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0746-min-cost-climbing-stairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0746-min-cost-climbing-stairs) |
+| [0788-rotated-digits](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0788-rotated-digits) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2262-total-appeal-of-a-string) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0728-self-dividing-numbers](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0728-self-dividing-numbers) |
+| [0788-rotated-digits](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0788-rotated-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
