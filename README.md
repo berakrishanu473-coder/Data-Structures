@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0746-min-cost-climbing-stairs) |
+| [0789-escape-the-ghosts](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0789-escape-the-ghosts) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0728-self-dividing-numbers](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0728-self-dividing-numbers) |
 | [0788-rotated-digits](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0788-rotated-digits) |
+| [0789-escape-the-ghosts](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0789-escape-the-ghosts) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
