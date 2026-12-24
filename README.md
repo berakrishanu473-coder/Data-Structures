@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0746-min-cost-climbing-stairs) |
 | [0766-toeplitz-matrix](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0766-toeplitz-matrix) |
+| [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
 | [0789-escape-the-ghosts](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0789-escape-the-ghosts) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
+| [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
 | [0791-custom-sort-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0791-custom-sort-string) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
 | [0680-valid-palindrome-ii](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
+| [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
+| [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
 | [2104-sum-of-subarray-ranges](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
@@ -236,5 +240,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
+| [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
 | [2104-sum-of-subarray-ranges](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
