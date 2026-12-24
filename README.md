@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0746-min-cost-climbing-stairs) |
+| [0766-toeplitz-matrix](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0766-toeplitz-matrix) |
 | [0789-escape-the-ghosts](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0789-escape-the-ghosts) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
+| [0766-toeplitz-matrix](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0766-toeplitz-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Math
