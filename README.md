@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0746-min-cost-climbing-stairs) |
 | [0766-toeplitz-matrix](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0766-toeplitz-matrix) |
 | [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0789-escape-the-ghosts](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0789-escape-the-ghosts) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0646-maximum-length-of-pair-chain) |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
 | [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0791-custom-sort-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0791-custom-sort-string) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0729-my-calendar-i](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0729-my-calendar-i) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0786-k-th-smallest-prime-fraction) |
 ## Binary Tree
 |  |
 | ------- |
@@ -145,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
@@ -186,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0786-k-th-smallest-prime-fraction) |
 ## Bucket Sort
 |  |
 | ------- |
