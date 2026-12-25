@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0680-valid-palindrome-ii) |
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
 | [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
+| [0784-letter-case-permutation](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0784-letter-case-permutation) |
 | [0791-custom-sort-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0791-custom-sort-string) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1844-replace-all-digits-with-characters) |
@@ -242,4 +243,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
 | [2104-sum-of-subarray-ranges](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2104-sum-of-subarray-ranges) |
+## Backtracking
+|  |
+| ------- |
+| [0784-letter-case-permutation](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0784-letter-case-permutation) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0784-letter-case-permutation](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0784-letter-case-permutation) |
 <!---LeetCode Topics End-->
