@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0769-max-chunks-to-make-sorted](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0769-max-chunks-to-make-sorted) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0789-escape-the-ghosts](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0789-escape-the-ghosts) |
+| [0804-unique-morse-code-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0804-unique-morse-code-words) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0692-top-k-frequent-words) |
 | [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0791-custom-sort-string) |
+| [0804-unique-morse-code-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0804-unique-morse-code-words) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [2262-total-appeal-of-a-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2295-replace-elements-in-an-array) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0763-partition-labels) |
 | [0784-letter-case-permutation](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0784-letter-case-permutation) |
 | [0791-custom-sort-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0791-custom-sort-string) |
+| [0804-unique-morse-code-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0804-unique-morse-code-words) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
