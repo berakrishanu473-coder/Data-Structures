@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [0797-all-paths-from-source-to-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0797-all-paths-from-source-to-target) |
+| [0814-binary-tree-pruning](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0814-binary-tree-pruning) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0814-binary-tree-pruning](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0814-binary-tree-pruning) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0669-trim-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0814-binary-tree-pruning](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0814-binary-tree-pruning) |
 ## Two Pointers
 |  |
 | ------- |
