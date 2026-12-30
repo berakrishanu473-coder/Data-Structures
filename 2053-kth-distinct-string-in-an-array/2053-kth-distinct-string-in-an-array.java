@@ -22,14 +22,6 @@ class Solution {
             return "";
         }
 
-        int i = 1;
-        for(String s: list) {
-            if(i == k) {
-                return s;
-            }
-            i++;
-        }
-
-        return "";
+        return list.get(k-1);
     }
 }
