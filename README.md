@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0797-all-paths-from-source-to-target) |
+| [1791-find-center-of-star-graph](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1791-find-center-of-star-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
