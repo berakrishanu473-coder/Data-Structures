@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0278-first-bad-version) |
 | [0669-trim-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0669-trim-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0718-maximum-length-of-repeated-subarray) |
@@ -287,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0797-all-paths-from-source-to-target) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
