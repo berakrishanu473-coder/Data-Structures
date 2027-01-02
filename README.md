@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [0797-all-paths-from-source-to-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0797-all-paths-from-source-to-target) |
 | [0814-binary-tree-pruning](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0814-binary-tree-pruning) |
+| [0841-keys-and-rooms](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0695-max-area-of-island) |
 | [0797-all-paths-from-source-to-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0797-all-paths-from-source-to-target) |
+| [0841-keys-and-rooms](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0797-all-paths-from-source-to-target) |
+| [0841-keys-and-rooms](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0841-keys-and-rooms) |
 | [1791-find-center-of-star-graph](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1791-find-center-of-star-graph) |
 ## Directed Acyclic Graph
 |  |
