@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0811-subdomain-visit-count) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2295-replace-elements-in-an-array) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/0811-subdomain-visit-count) |
 | [1202-smallest-string-with-swaps](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/berakrishanu473-coder/Data-Structures/tree/master/2053-kth-distinct-string-in-an-array) |
